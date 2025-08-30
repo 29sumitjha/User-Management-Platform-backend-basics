@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <style>
+        body{
+            background-color: burlywood;
+        }
+    </style>
+</head>
+<body>
+    <h2>The total numbers of users are : <%=count%></h2>
+    <form method="get" action="/user/new">
+        <button style="color:white; background-color:blue">Join us today!</button>
+    </form><br>
+    <form method="get" action="/user">
+        <br>
+        <button style="color:grey; background-color:yellow">Click to see User details</button>
+    </form>
+
+</body>
+</html>

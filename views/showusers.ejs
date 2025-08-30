@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All users</title>
+    <style>
+        body{
+            background-color: burlywood;
+        }
+        table, th, td{
+            border :1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Users Details:</h1>
+    <table>
+        <tr>
+            <th style="color:white; background-color:darkgray">Id</th>
+            <th style="color:white; background-color:darkgray">Email</th>
+            <th style="color:white; background-color:darkgray">Username</th>
+        </tr>
+        <% for(user of users){ %>
+            <tr>
+                <td><%= user.id %></td>
+                <td><%= user.email %></td>
+                <td><%= user.username %></td>
+                <td>
+                    <form method="GET" action="/user/<%=user.id%>/edit">
+                        <button style="color:black; background-color:cadetblue">Edit Username</button>
+                    </form>
+                </td>
+                <td>
+                    <form>
+                        <button style="color:black; background-color:darkred">Delete</button>
+                    </form>
+                </td>
+            </tr>
+        <% } %>
+    </table>
+</body>
+</html>
+
